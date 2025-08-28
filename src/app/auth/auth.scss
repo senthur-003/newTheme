@@ -1,0 +1,97 @@
+.imgView {
+    min-width: 100vw;
+    min-height: 100vh;
+    max-width: 100vw;
+    max-height: 100vh;
+    overflow-y: hidden;
+    overscroll-behavior: none;
+}
+
+
+.loginframe {
+    position: fixed;
+    inset: 0;
+    /* Shorthand for top: 0, right: 0, bottom: 0, left: 0 */
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Add this to center horizontally */
+}
+
+
+
+/* Container for the entire page, providing a positioning context */
+.main-container {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+    display: flex;
+    /* To center content if needed */
+    align-items: center;
+    /* To center content vertically */
+    justify-content: center;
+    /* To center content horizontally */
+}
+
+/* The SVG background layer */
+.wave-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* The height of the SVG container will fill the parent */
+    z-index: -1;
+    /* Pushes the SVG behind the content */
+}
+
+/* The SVG itself, ensures it covers the full width and height of its container */
+.wave-svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* Wrapper for the login content to position it on top of the waves */
+.login-wrapper {
+    position: relative;
+    z-index: 1;
+    /* Ensures this layer is on top of the SVG */
+    width: 100%;
+    max-width: 960px;
+    /* Optional: Sets a max-width for the login form container */
+    padding: 20px;
+}
+
+/* The login form itself, using Bootstrap's flexbox */
+.login-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    /* Add styling for the login form box, e.g., background, border-radius, box-shadow */
+    background-color: white;
+    /* Example */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+}
+
+/* Ensure the router-outlet container is properly styled */
+.col-lg-6 {
+    /* You can add your animation and other styles here */
+}
+
+.authImg {
+    height: 10%;
+    width: 50%;
+}
+
+// @media (max-width: 767.98px) {
+//     .authImg {
+//         // text-align: center;
+//         height: 10%;
+//         width: 50%;
+//     }
+// }

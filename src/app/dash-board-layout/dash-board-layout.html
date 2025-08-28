@@ -1,0 +1,48 @@
+<div class="container-fluid layout ">
+    <div class="d-flex flex-row ">
+        <div class="d-none d-md-block ">
+            <app-sidebar></app-sidebar>
+        </div>
+        <div [ngClass]="utilSer.isActive() ? 'active-width' : 'default-width'">
+            <div class="navbg d-flex flex-column justify-content-center pt-2 ps-3 pb-2">
+                <div class="d-flex flex-row justify-content-start">
+                    <i class="bi bi-list d-none d-md-block " (click)="utilSer.sideMenuToggle()"
+                        *ngIf="utilSer.isActive()"></i>
+                    <i class="bi bi-arrow-right d-none d-md-block " (click)="utilSer.sideMenuToggle()"
+                        *ngIf="!utilSer.isActive()"></i>
+                    <i class="bi bi-list d-block d-md-none ms-2" data-bs-toggle="offcanvas" href="#offcanvasScrolling"
+                        role="button" aria-controls="offcanvasScrolling"></i>
+                </div>
+            </div>
+            <router-outlet></router-outlet>
+        </div>
+    </div>
+
+</div>
+<div class="d-none d-md-block footerset">
+    <app-footer></app-footer>
+</div>
+
+<div class="offcanvas offcanvas-start  canvaset" tabindex="-1" id="offcanvasScrolling"
+    aria-labelledby="offcanvasScrolling">
+    <div class="offcanvas-body">
+        <div class=" mt-3 d-flex flex-row ">
+            <a routerLink="./dashboard" class="dropdown-toggle" id="imageDropdown" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                <i class="bi bi-house-door "></i><span>Home</span>
+            </a>
+        </div>
+        <div class=" mt-3 d-flex flex-row ">
+            <a routerLink="./profile" class="dropdown-toggle" id="imageDropdown" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                <i class="bi bi-people "></i><span>Profile</span>
+            </a>
+        </div>
+        <div class=" mt-3 d-flex flex-row ">
+            <a routerLink="./settings" class="dropdown-toggle" id="imageDropdown" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                <i class="bi bi-gear"></i><span *ngIf="utilSer.isActive()">Settings</span>
+            </a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,58 @@
+.bgSet {
+  background-color: rgba(0, 0, 0, 0.507);
+  min-height: 100vh !important;
+}
+
+.sidemenu {
+  background-color: black;
+  color: #ffffff;
+  min-height: 100vh;
+height: 100%;
+}
+
+.sidemenu i {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+
+.sidemenu span {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-right: 10px;
+}
+
+.active-width {
+  min-width: 10vw;
+  max-width: 10vw;
+}
+
+.default-width {
+  min-width: 2vw;
+  max-width: 2vw;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+  margin-top: 0;
+  /* Adjust as needed */
+}
+
+/* Optional: To hide the dropdown arrow that's part of the toggle */
+.dropdown-toggle::after {
+  display: none;
+}
+
+.dropdown a {
+  color: white !important;
+  text-decoration: none;
+}
+
+.dropdown ul li a {
+  color: rgb(8, 8, 8) !important;
+}
+
+.dropdown-menu {
+  margin-left: 35px;
+}

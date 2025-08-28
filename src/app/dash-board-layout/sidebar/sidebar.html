@@ -1,0 +1,42 @@
+<div class="d-flex flex-column sidemenu " [ngClass]="utilSer.isActive() ? 'active-width' : 'default-width'">
+    <!-- <div class=" mt-3 d-flex flex-row ">
+        <i class="bi bi-house-door "></i><span *ngIf="utilSer.isActive()">Home</span>
+    </div>
+    <div class=" mt-3 d-flex flex-row ">
+        <i class="bi bi-people "></i>
+        <span *ngIf="utilSer.isActive()">Profile</span>
+    </div>
+    <div class=" mt-3 d-flex flex-row ">
+        <i class="bi bi-gear"></i><span *ngIf="utilSer.isActive()">Settings</span>
+    </div> -->
+    <div class="dropdown mt-4 d-flex flex-row">
+        <a routerLink="./dashboard" class="dropdown-toggle" id="imageDropdown" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            <i class="bi bi-house-door "></i><span *ngIf="utilSer.isActive()">Home</span>
+        </a>
+        <ul class="dropdown-menu" aria-labelledby="imageDropdown" [hidden]="utilSer.isActive()">
+            <li><a class="dropdown-item" routerLink="./dashboard"
+                    [style.display]="utilSer.isActive() ? 'none' : 'block'">Home</a></li>
+        </ul>
+    </div>
+    <div class="dropdown mt-4 d-flex flex-row">
+        <a routerLink="./profile" class="dropdown-toggle" id="imageDropdown" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            <i class="bi bi-people "></i><span *ngIf="utilSer.isActive()">Profile</span>
+        </a>
+        <ul class="dropdown-menu" aria-labelledby="imageDropdown" [hidden]="utilSer.isActive()">
+            <li><a class="dropdown-item" routerLink="./profile"
+                    [style.display]="utilSer.isActive() ? 'none' : 'block'">Profile</a></li>
+        </ul>
+    </div>
+    <div class="dropdown mt-4 d-flex flex-row">
+        <a routerLink="./settings" class="dropdown-toggle" id="imageDropdown" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            <i class="bi bi-gear"></i><span *ngIf="utilSer.isActive()">Settings</span>
+        </a>
+        <ul class="dropdown-menu" aria-labelledby="imageDropdown" [hidden]="utilSer.isActive()">
+            <li><a class="dropdown-item" routerLink="./settings"
+                    [style.display]="utilSer.isActive() ? 'none' : 'block'">Settings</a></li>
+        </ul>
+    </div>
+</div>
